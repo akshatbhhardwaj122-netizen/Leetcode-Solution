@@ -1,4 +1,4 @@
-# Medium Questions (37)
+# Medium Questions (38)
 
 *[Back to top](<../README.md>)*
 
@@ -18,6 +18,7 @@
 |   55 | [Jump Game](<https://leetcode.com/problems/jump-game>)                                                                                                                       | Medium  | B75, N150      | [solution](<_55. Jump Game.md>)                                                              | java        | Jun 09, 2026    |
 |   62 | [Unique Paths](<https://leetcode.com/problems/unique-paths>)                                                                                                                 | Medium  | B75, N150      | [solution](<_62. Unique Paths.md>)                                                           | java        | May 26, 2026    |
 |   63 | [Unique Paths II](<https://leetcode.com/problems/unique-paths-ii>)                                                                                                           | Medium  |                | [solution](<_63. Unique Paths II.md>)                                                        | java        | May 26, 2026    |
+|   67 | [Add Binary](<https://leetcode.com/problems/add-binary>)                                                                                                                     | Medium  |                | [solution](<_67. Add Binary.md>)                                                             | java        | Mar 21, 2026    |
 |   77 | [Combinations](<https://leetcode.com/problems/combinations>)                                                                                                                 | Medium  |                | [solution](<_77. Combinations.md>)                                                           | java        | Aug 26, 2026    |
 |   78 | [Subsets](<https://leetcode.com/problems/subsets>)                                                                                                                           | Medium  | N150           | [solution](<_78. Subsets.md>)                                                                | java        | Feb 24, 2026    |
 |   90 | [Subsets II](<https://leetcode.com/problems/subsets-ii>)                                                                                                                     | Medium  | N150           | [solution](<_90. Subsets II.md>)                                                             | java        | May 15, 2026    |

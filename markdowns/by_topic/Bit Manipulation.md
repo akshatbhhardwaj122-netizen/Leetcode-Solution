@@ -6,7 +6,7 @@
 
 |    # | Title                                                                                        | Level   | Cats      | Solution                                                | Languages   | Date Complete   |
 |-----:|:---------------------------------------------------------------------------------------------|:--------|:----------|:--------------------------------------------------------|:------------|:----------------|
-|   67 | [Add Binary](<https://leetcode.com/problems/add-binary>)                                     | Easy    |           | [solution](<../_67. Add Binary.md>)                     | java        | Mar 21, 2026    |
+|   67 | [Add Binary](<https://leetcode.com/problems/add-binary>)                                     | Medium  |           | [solution](<../_67. Add Binary.md>)                     | java        | Mar 21, 2026    |
 |   78 | [Subsets](<https://leetcode.com/problems/subsets>)                                           | Medium  | N150      | [solution](<../_78. Subsets.md>)                        | java        | Feb 24, 2026    |
 |   90 | [Subsets II](<https://leetcode.com/problems/subsets-ii>)                                     | Medium  | N150      | [solution](<../_90. Subsets II.md>)                     | java        | May 15, 2026    |
 |  136 | [Single Number](<https://leetcode.com/problems/single-number>)                               | Easy    | N150      | [solution](<../_136. Single Number.md>)                 | java        | Mar 19, 2026    |
